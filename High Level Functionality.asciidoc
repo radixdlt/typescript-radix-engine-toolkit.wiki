@@ -19,7 +19,7 @@ bucket, and the deposited into another account.
 
 [source,ts]
 ----
-import { ManifestBuilder, address, bucket, decimal } from "@radixdlt/radix-engine-toolkit";
+import { ManifestBuilder, address, bucket, decimal } from "@radixdlt/radix-engine-toolkit"; <1>
 
 let manifest = new ManifestBuilder()
     .callMethod(
@@ -43,6 +43,7 @@ let manifest = new ManifestBuilder()
 
 console.log(manifest.toString());
 ----
+<1> An example callout
 
 == Constructing Transactions
 
